@@ -72,10 +72,63 @@
 
 ## 📂 My Projects
 
-- 🍰 Cake Bakery Website
-- 🧪 Google Keep Testing
-- 💻 Customer Management System
-- 🌐 Python Full Stack Practicals
+-
+<h2 align="center">🚀 My Featured Projects</h2>
+
+<table>
+<tr>
+<td width="50%">
+<h3 align="center">🍰 Cake Bakery Website</h3>
+<p align="center">
+A simple bakery website created using HTML and CSS.
+</p>
+<p align="center">
+<a href="https://github.com/Aditimane2005/CakeBakeryWebsite">
+View Project →
+</a>
+</p>
+</td>
+
+<td width="50%">
+<h3 align="center">🧪 Google Keep Testing</h3>
+<p align="center">
+Manual testing project with test cases and bug reports.
+</p>
+<p align="center">
+<a href="https://github.com/Aditimane2005/Google-Keep-Testing">
+View Project →
+</a>
+</p>
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+<h3 align="center">💻 Customer Management System</h3>
+<p align="center">
+A customer management project developed as a group project.
+</p>
+<p align="center">
+<a href="https://github.com/Aditimane2005/Customer-Management-System-Project">
+View Project →
+</a>
+</p>
+</td>
+
+<td width="50%">
+<h3 align="center">🐍 Python Full Stack</h3>
+<p align="center">
+My learning journey and practical work in Python Full Stack Development.
+</p>
+<p align="center">
+<a href="https://github.com/Aditimane2005/Python-Fullstack">
+View Project →
+</a>
+</p>
+</td>
+</tr>
+</table>
+
 
 ---
 
