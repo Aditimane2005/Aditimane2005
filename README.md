@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=Aditi%20Mane&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Python%20Full%20Stack%20Developer&descAlignY=55" width="100%" />
+</p>
 <!-- Animated Header -->
 <h1 align="center">Hi 👋, I'm Aditi Mane</h1>
 
