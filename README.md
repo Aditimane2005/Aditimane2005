@@ -1,69 +1,74 @@
-# Hi, I'm Aditi Mane! 👋
+<!-- Animated Header -->
+<h1 align="center">Hi 👋, I'm Aditi Mane</h1>
 
-### Aspiring Software Developer | Python Full Stack Learner
+<h3 align="center">💻 Aspiring Python Full Stack Developer | MCS Student</h3>
 
-Welcome to my GitHub profile! 🚀
-
-I'm an MCS student with a background in Computer Science. I enjoy learning new technologies, building projects, and improving my technical skills.
-
-- 🎓 Completed BCS and currently pursuing MCS.
-- 💻 Interested in Software Development and Web Technologies.
-- 🌱 Currently learning Python Full Stack Development.
-- ☕ Knowledge of Core Java and Software Testing.
-- 🔍 Interested in creating practical and user-friendly applications.
-- 🎯 Goal: To become a skilled Software Developer.
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Python+Full+Stack+Learner;Building+My+Developer+Journey;Learning+Something+New+Every+Day" />
+</p>
 
 ---
 
-## 🛠️ Technical Skills
+## 🙋‍♀️ About Me
 
-### Programming Languages
-- Java
-- Python 
+- 🎓 Completed BCS and currently pursuing MCS.
+- 💻 Passionate about Software Development.
+- 🌱 Currently learning Python Full Stack Development.
+- ☕ Familiar with Core Java and Software Testing.
+- 🚀 Exploring modern web technologies.
+- 🎯 Working towards becoming a skilled Software Developer.
 
-### Web Technologies
-- HTML
-- CSS 
+---
 
-### Software Testing
-- Manual Testing
-- Selenium WebDriver (Basics)
-- TestNG (Basics)
+## 🛠️ Languages & Tools
 
-### Tools
-- Git & GitHub
-- VS Code
-- Eclipse
-- TestRail
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,java,python,git,github,vscode,eclipse" />
+</p>
+
+---
+
+## 📚 Currently Learning
+
+- HTML & CSS
+- Python Programming
+- Frontend Development
+- Backend Development
+- Database Management
 
 ---
 
 ## 📂 My Projects
 
-| Project | Description |
-|---|---|
-| Cake Bakery Website | HTML-based bakery website |
-| Google Keep Testing | Manual testing project using TestRail |
-| Customer Management System | Customer management project |
-| Portfolio | Personal portfolio website |
+- 🍰 Cake Bakery Website
+- 🧪 Google Keep Testing
+- 💻 Customer Management System
+- 🌐 Python Full Stack Practicals
 
 ---
 
 ## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aditimane2005&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aditimane2005&layout=compact&theme=tokyonight)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Aditimane2005&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditimane2005&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
 ---
 
 ## 🌐 Connect With Me
 
-- 💼 [LinkedIn](https://www.linkedin.com/in/aditi-mane-44176034b)
-- 🐙 [GitHub](https://github.com/Aditimane2005)
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditi-mane-44176034b">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
+  </a>
+  <a href="https://github.com/Aditimane2005">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
 
 ---
 
-### ✨ "Learning every day, building my future one project at a time!"
+<h3 align="center">✨ Learning | Building | Growing ✨</h3>
 
-Thanks for visiting my profile! 😊
+<h4 align="center">Thanks for visiting my profile! 💙</h4>
