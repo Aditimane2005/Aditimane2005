@@ -25,8 +25,37 @@
 
 ## 🛠️ Languages & Tools
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,java,python,git,github,vscode,eclipse" />
+
+<h2 align="center">🛠️ Technical Skills</h2>
+
+<h3 align="center">💻 Programming Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,python" />
+</p>
+
+<h3 align="center">🌐 Web Technologies</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>
+
+<h3 align="center">🔧 Tools & Technologies</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,selenium" />
+</p>
+
+<h3 align="center">🧪 Software Testing</h3>
+
+<p align="center">
+  Manual Testing | TestNG (Basics) | Selenium (Basics)
+</p>
+
+<h3 align="center">📚 Currently Learning</h3>
+
+<p align="center">
+  Python Full Stack Development
 </p>
 
 ---
