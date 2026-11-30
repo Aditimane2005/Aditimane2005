@@ -143,14 +143,37 @@ View Project →
 
 ## 🌐 Connect With Me
 
+
+<h2 align="center">🌐 Connect With Me</h2>
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/aditi-mane-44176034b">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
-  </a>
   <a href="https://github.com/Aditimane2005">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/aditi-mane-44176034b">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
+
+---
+
+<h2 align="center">👀 Profile Visitors</h2>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Aditimane2005&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+</p>
+
+---
+
+<h3 align="center">
+  💙 Thank You for Visiting My Profile!
+</h3>
+
+<p align="center">
+  <i>Learning Every Day | Building Every Day | Growing Every Day</i>
+</p>
+
 
 ---
 
@@ -161,3 +184,9 @@ View Project →
 <p align="center">
   <img src="https://raw.githubusercontent.com/Aditimane2005/Aditimane2005/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
 </p>
+
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=120&section=footer" width="100%"/>
+</p>
+
