@@ -1,189 +1,150 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=200&section=header&text=Aditi%20Mane&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20Python%20Full%20Stack%20Developer&descAlignY=55" width="100%" />
-</p>
-<!-- Animated Header -->
-<h1 align="center">Hi 👋, I'm Aditi Mane</h1>
+ <div align="center">
 
-<h3 align="center">💻 Aspiring Python Full Stack Developer | MCS Student</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Aditi%20Mane&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub!;Python+Full+Stack+Learner;Building+My+Developer+Journey;Learning+Something+New+Every+Day" />
-</p>
+# 👋 Hi, I'm Aditi Mane
+
+### Aspiring Software Developer | Python Full Stack Learner
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00BFFF&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+Profile!;MCS+Student;Learning+Python+Full+Stack;Building+My+Developer+Journey" />
+
+</div>
 
 ---
 
-## 🙋‍♀️ About Me
+## 👩‍💻 About Me
 
-- 🎓 Completed BCS and currently pursuing MCS.
-- 💻 Passionate about Software Development.
+Hello! I'm Aditi, a Computer Science graduate currently pursuing my Master's in Computer Science (MCS).
+
+- 🎓 Completed BCS and pursuing MCS.
+- 💻 Interested in Software Development and Web Technologies.
 - 🌱 Currently learning Python Full Stack Development.
-- ☕ Familiar with Core Java and Software Testing.
-- 🚀 Exploring modern web technologies.
-- 🎯 Working towards becoming a skilled Software Developer.
+- ☕ Familiar with Core Java.
+- 🧪 Completed Software Testing training.
+- 🚀 Learning by building practical projects.
+- 🎯 Goal: To become a skilled Software Developer.
 
 ---
 
+## 🛠️ Technical Skills
 
+### Programming Languages
 
-<h2 align="center">🛠️ Technical Skills</h2>
-
-<h3 align="center">💻 Programming Languages</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python" />
+<p>
+<img src="https://skillicons.dev/icons?i=java,python" />
 </p>
 
-<h3 align="center">🌐 Web Technologies</h3>
+### Web Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css" />
+<p>
+<img src="https://skillicons.dev/icons?i=html,css" />
 </p>
 
-<h3 align="center">🔧 Tools & Technologies</h3>
+### Tools & Platforms
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse,selenium" />
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,eclipse" />
 </p>
 
-<h3 align="center">🧪 Software Testing</h3>
+### Software Testing
 
-<p align="center">
-  Manual Testing | TestNG (Basics) | Selenium (Basics)
-</p>
-
-<h3 align="center">📚 Currently Learning</h3>
-
-<p align="center">
-  Python Full Stack Development
-</p>
+- Manual Testing
+- Test Case Design
+- Bug Reporting
+- Selenium WebDriver (Basics)
+- TestNG (Basics)
+- TestRail
 
 ---
 
 ## 📚 Currently Learning
 
-- HTML & CSS
 - Python Programming
-- Frontend Development
-- Backend Development
-- Database Management
+- HTML & CSS
+- Python Full Stack Development
+- Frontend and Backend Development
+- Database Concepts
 
 ---
 
+## 🚀 Featured Projects
 
+### 🍰 Cake Bakery Website
+A website project created using HTML and CSS.
 
-<h2 align="center">🚀 My Featured Projects</h2>
+[View Repository](https://github.com/Aditimane2005/CakeBakeryWebsite)
 
-<table>
-<tr>
-<td width="50%">
-<h3 align="center">🍰 Cake Bakery Website</h3>
-<p align="center">
-A simple bakery website created using HTML and CSS.
-</p>
-<p align="center">
-<a href="https://github.com/Aditimane2005/CakeBakeryWebsite">
-View Project →
-</a>
-</p>
-</td>
+### 🧪 Google Keep Testing
+A manual software testing project with test cases and bug reports.
 
-<td width="50%">
-<h3 align="center">🧪 Google Keep Testing</h3>
-<p align="center">
-Manual testing project with test cases and bug reports.
-</p>
-<p align="center">
-<a href="https://github.com/Aditimane2005/Google-Keep-Testing">
-View Project →
-</a>
-</p>
-</td>
-</tr>
+[View Repository](https://github.com/Aditimane2005/Google-Keep-Testing)
 
-<tr>
-<td width="50%">
-<h3 align="center">💻 Customer Management System</h3>
-<p align="center">
-A customer management project developed as a group project.
-</p>
-<p align="center">
-<a href="https://github.com/Aditimane2005/Customer-Management-System-Project">
-View Project →
-</a>
-</p>
-</td>
+### 💻 Customer Management System
+A group project focused on customer management.
 
-<td width="50%">
-<h3 align="center">🐍 Python Full Stack</h3>
-<p align="center">
-My learning journey and practical work in Python Full Stack Development.
-</p>
-<p align="center">
-<a href="https://github.com/Aditimane2005/Python-Fullstack">
-View Project →
-</a>
-</p>
-</td>
-</tr>
-</table>
+[View Repository](https://github.com/Aditimane2005/Customer-Management-System-Project)
 
+### 🌐 Python Full Stack
+My learning repository containing web development practicals.
+
+[View Repository](https://github.com/Aditimane2005/Python-Fullstack)
 
 ---
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aditimane2005&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditimane2005&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
-</p>
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Aditimane2005&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aditimane2005&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Aditimane2005/Aditimane2005/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
 
 ---
 
 ## 🌐 Connect With Me
 
+<div align="center">
 
+<a href="https://github.com/Aditimane2005">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<p align="center">
-  <a href="https://github.com/Aditimane2005">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+<a href="https://www.linkedin.com/in/aditi-mane-44176034b">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-  <a href="https://www.linkedin.com/in/aditi-mane-44176034b">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<h2 align="center">👀 Profile Visitors</h2>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Aditimane2005&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
-</p>
+</div>
 
 ---
 
-<h3 align="center">
-  💙 Thank You for Visiting My Profile!
-</h3>
+## 👀 Profile Visitors
 
-<p align="center">
-  <i>Learning Every Day | Building Every Day | Growing Every Day</i>
-</p>
+<div align="center">
 
+<img src="https://komarev.com/ghpvc/?username=Aditimane2005&label=Profile%20Views&color=0e75b6&style=for-the-badge"/>
+
+</div>
 
 ---
 
-<h3 align="center">✨ Learning | Building | Growing ✨</h3>
+<div align="center">
 
+### 💙 Learning | Building | Growing
 
+*Every day is an opportunity to learn something new!*
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Aditimane2005/Aditimane2005/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=120&section=footer" width="100%"/>
 
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=120&section=footer" width="100%"/>
-</p>
-
+</div>
