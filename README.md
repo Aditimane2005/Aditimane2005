@@ -70,7 +70,7 @@
 ---
 
 
--
+
 <h2 align="center">🚀 My Featured Projects</h2>
 
 <table>
@@ -142,7 +142,6 @@ View Project →
 ## 🌐 Connect With Me
 
 
-<h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
   <a href="https://github.com/Aditimane2005">
