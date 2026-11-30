@@ -72,3 +72,7 @@
 <h3 align="center">✨ Learning | Building | Growing ✨</h3>
 
 <h4 align="center">Thanks for visiting my profile! 💙</h4>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Aditimane2005/Aditimane2005/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+</p>
