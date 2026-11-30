@@ -23,7 +23,6 @@
 
 ---
 
-## 🛠️ Languages & Tools
 
 
 <h2 align="center">🛠️ Technical Skills</h2>
@@ -70,7 +69,6 @@
 
 ---
 
-## 📂 My Projects
 
 -
 <h2 align="center">🚀 My Featured Projects</h2>
